@@ -1,0 +1,2 @@
+epoch,loss,ce,supcon,valid_acc,valid_f1
+1,5.3796,2.6657,2.7139,0.3594,0.218

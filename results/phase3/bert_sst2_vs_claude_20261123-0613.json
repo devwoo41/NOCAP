@@ -1,0 +1,363 @@
+{
+  "model": "textattack/bert-base-uncased-SST-2",
+  "n": 300,
+  "input": "/home/woojuyee/TETO/01_Reddit/data/labeled/reddit_claude_labels.jsonl",
+  "timestamp": "2026-11-23T06:13",
+  "claude_label_dist": {
+    "positive": 126,
+    "neutral": 91,
+    "negative": 83
+  },
+  "claude_mixed_count": 27,
+  "bert_pred_dist_all": {
+    "positive": 151,
+    "negative": 149
+  },
+  "polar_subset": {
+    "n": 209,
+    "accuracy": 0.9043062200956937,
+    "macro_f1": 0.9015451290748069,
+    "confusion_rows_claude_cols_bert[neg,pos]": [
+      [
+        77,
+        6
+      ],
+      [
+        14,
+        112
+      ]
+    ],
+    "mean_bert_conf": 0.9656960368156433
+  },
+  "neutral_subset": {
+    "n": 91,
+    "bert_pred_dist": {
+      "positive": 33,
+      "negative": 58
+    },
+    "mean_bert_conf": 0.9232788681983948,
+    "frac_conf_ge_0.9": 0.7802197802197802,
+    "frac_conf_ge_0.99": 0.4175824175824176
+  },
+  "mixed_subset": {
+    "n": 27,
+    "bert_pred_dist": {
+      "positive": 14,
+      "negative": 13
+    },
+    "mean_bert_conf": 0.9288219809532166
+  },
+  "three_class": {
+    "acc_no_neutral_option": 0.63,
+    "neutral_share": 0.30333333333333334,
+    "best_threshold_rule": {
+      "conf_threshold_for_neutral": 0.98,
+      "acc3": 0.6833333333333333,
+      "macro_f1_3": 0.6644038713730878
+    },
+    "threshold_sweep": [
+      {
+        "conf_threshold_for_neutral": 0.5,
+        "acc3": 0.63,
+        "macro_f1_3": 0.49081912112535786
+      },
+      {
+        "conf_threshold_for_neutral": 0.52,
+        "acc3": 0.6333333333333333,
+        "macro_f1_3": 0.4990233523430823
+      },
+      {
+        "conf_threshold_for_neutral": 0.54,
+        "acc3": 0.6366666666666667,
+        "macro_f1_3": 0.5133478465018996
+      },
+      {
+        "conf_threshold_for_neutral": 0.56,
+        "acc3": 0.64,
+        "macro_f1_3": 0.5210391762756091
+      },
+      {
+        "conf_threshold_for_neutral": 0.58,
+        "acc3": 0.6366666666666667,
+        "macro_f1_3": 0.519300083352078
+      },
+      {
+        "conf_threshold_for_neutral": 0.6,
+        "acc3": 0.64,
+        "macro_f1_3": 0.5323057090832917
+      },
+      {
+        "conf_threshold_for_neutral": 0.62,
+        "acc3": 0.6433333333333333,
+        "macro_f1_3": 0.5394935007192698
+      },
+      {
+        "conf_threshold_for_neutral": 0.64,
+        "acc3": 0.64,
+        "macro_f1_3": 0.5370954901567674
+      },
+      {
+        "conf_threshold_for_neutral": 0.66,
+        "acc3": 0.6366666666666667,
+        "macro_f1_3": 0.5351752847753874
+      },
+      {
+        "conf_threshold_for_neutral": 0.68,
+        "acc3": 0.6366666666666667,
+        "macro_f1_3": 0.5351752847753874
+      },
+      {
+        "conf_threshold_for_neutral": 0.7,
+        "acc3": 0.64,
+        "macro_f1_3": 0.54213750850919
+      },
+      {
+        "conf_threshold_for_neutral": 0.72,
+        "acc3": 0.6366666666666667,
+        "macro_f1_3": 0.5401954177897573
+      },
+      {
+        "conf_threshold_for_neutral": 0.74,
+        "acc3": 0.6333333333333333,
+        "macro_f1_3": 0.537736613441739
+      },
+      {
+        "conf_threshold_for_neutral": 0.76,
+        "acc3": 0.6333333333333333,
+        "macro_f1_3": 0.5473884265985706
+      },
+      {
+        "conf_threshold_for_neutral": 0.78,
+        "acc3": 0.6333333333333333,
+        "macro_f1_3": 0.5521241414196675
+      },
+      {
+        "conf_threshold_for_neutral": 0.8,
+        "acc3": 0.6333333333333333,
+        "macro_f1_3": 0.5556614335181859
+      },
+      {
+        "conf_threshold_for_neutral": 0.82,
+        "acc3": 0.6333333333333333,
+        "macro_f1_3": 0.5633559977196568
+      },
+      {
+        "conf_threshold_for_neutral": 0.84,
+        "acc3": 0.6333333333333333,
+        "macro_f1_3": 0.5669916521275913
+      },
+      {
+        "conf_threshold_for_neutral": 0.86,
+        "acc3": 0.64,
+        "macro_f1_3": 0.5790160444649881
+      },
+      {
+        "conf_threshold_for_neutral": 0.88,
+        "acc3": 0.6366666666666667,
+        "macro_f1_3": 0.582587522568269
+      },
+      {
+        "conf_threshold_for_neutral": 0.9,
+        "acc3": 0.6366666666666667,
+        "macro_f1_3": 0.5853769897113551
+      },
+      {
+        "conf_threshold_for_neutral": 0.92,
+        "acc3": 0.6533333333333333,
+        "macro_f1_3": 0.6116433093281796
+      },
+      {
+        "conf_threshold_for_neutral": 0.94,
+        "acc3": 0.6533333333333333,
+        "macro_f1_3": 0.6141732227276783
+      },
+      {
+        "conf_threshold_for_neutral": 0.96,
+        "acc3": 0.67,
+        "macro_f1_3": 0.6398631739888107
+      },
+      {
+        "conf_threshold_for_neutral": 0.98,
+        "acc3": 0.6833333333333333,
+        "macro_f1_3": 0.6644038713730878
+      }
+    ]
+  },
+  "top_confident_disagreements": [
+    {
+      "bert_conf": 0.9994173049926758,
+      "bert": "positive",
+      "claude": "neutral",
+      "sentence": "I was so excited for it too, I thought the trailers were great.",
+      "claude_rationale": "Praises trailers but 'was so excited' implies later disappointment; polarity balanced."
+    },
+    {
+      "bert_conf": 0.9993289709091187,
+      "bert": "positive",
+      "claude": "neutral",
+      "sentence": "He receives prophecies, gets this extraordinary journey, and ultimately has a relatively happy ending, while his men don’t.",
+      "claude_rationale": "Plot summary without evaluative attitude."
+    },
+    {
+      "bert_conf": 0.9991616010665894,
+      "bert": "positive",
+      "claude": "neutral",
+      "sentence": "I mean, I dont mind CG, just make a good movie.",
+      "claude_rationale": "Expresses a preference/demand, not a clear evaluation of a specific target; mildly implicit complaint."
+    },
+    {
+      "bert_conf": 0.9989917874336243,
+      "bert": "positive",
+      "claude": "neutral",
+      "sentence": "I also introduced my teenage daughters to your work through X-Men and Split.",
+      "claude_rationale": "Factual statement about introducing daughters to films; implicit fondness not explicit."
+    },
+    {
+      "bert_conf": 0.9989612698554993,
+      "bert": "negative",
+      "claude": "neutral",
+      "sentence": "When people are discussing bad films/bad scenes, it's often said that X scene or film was acted by the actor as well as they could, but the writing was just atrocious and dragged it down.",
+      "claude_rationale": "Generic description of how people discuss bad films; no evaluation of a specific target."
+    },
+    {
+      "bert_conf": 0.9988704919815063,
+      "bert": "negative",
+      "claude": "neutral",
+      "sentence": "What do you mean regular ear plugs are worthless?",
+      "claude_rationale": "Question challenging someone else's claim; no clear own evaluation."
+    },
+    {
+      "bert_conf": 0.9986932873725891,
+      "bert": "positive",
+      "claude": "neutral",
+      "sentence": "Ethan Hawke is the protagonist though and I don't consider him a bad person in that role.",
+      "claude_rationale": "Mild defense of a character; mostly descriptive opinion, no strong polarity."
+    },
+    {
+      "bert_conf": 0.9986121654510498,
+      "bert": "positive",
+      "claude": "neutral",
+      "sentence": "Happy Death Day, Werewolves Within, Companion!",
+      "claude_rationale": "Just a list of movie titles; no explicit evaluation."
+    },
+    {
+      "bert_conf": 0.9985029101371765,
+      "bert": "negative",
+      "claude": "positive",
+      "sentence": "They could've CGI'ed all of it and instead went old school for the love of the game.",
+      "claude_rationale": "Admiring the choice of practical effects 'for the love of the game'."
+    },
+    {
+      "bert_conf": 0.9982914328575134,
+      "bert": "positive",
+      "claude": "neutral",
+      "sentence": "For example, Andrei Tarkovsky actually enjoyed the first Terminator movie!",
+      "claude_rationale": "Factual report of another person's enjoyment; speaker's own stance unclear."
+    },
+    {
+      "bert_conf": 0.9981169104576111,
+      "bert": "negative",
+      "claude": "neutral",
+      "sentence": "Are we pretending that CGI is easy?",
+      "claude_rationale": "Rhetorical question defending CGI difficulty; no clear sentiment target."
+    },
+    {
+      "bert_conf": 0.9980775117874146,
+      "bert": "negative",
+      "claude": "neutral",
+      "sentence": "The boring answer is that Samsung faces pressure from both Chinese brands (which often undercut its pricing) and Apple (where a big iPhone refresh spurred sales).",
+      "claude_rationale": "Factual market analysis of Samsung's competitive pressures, no evaluative stance."
+    },
+    {
+      "bert_conf": 0.9976792931556702,
+      "bert": "negative",
+      "claude": "neutral",
+      "sentence": "He doesn't want to give credit for the horse, or am I misrembering it?",
+      "claude_rationale": "Factual question about a plot detail; no clear sentiment."
+    },
+    {
+      "bert_conf": 0.9973364472389221,
+      "bert": "positive",
+      "claude": "neutral",
+      "sentence": "I think this kind of character really works best in a series/long form, with time to “get to know” them more deeply.",
+      "claude_rationale": "Analytical opinion about format suitability; no clear evaluative polarity toward a specific target."
+    },
+    {
+      "bert_conf": 0.9969857931137085,
+      "bert": "negative",
+      "claude": "neutral",
+      "sentence": "Films/scenes with great writing let down by bad acting?",
+      "claude_rationale": "Question soliciting examples; no evaluation of a specific target."
+    },
+    {
+      "bert_conf": 0.9968694448471069,
+      "bert": "negative",
+      "claude": "neutral",
+      "sentence": "The question is whether he’s worse , or rather whether his men are truly as bad as he is.",
+      "claude_rationale": "Poses a question about characters; no evaluative stance expressed."
+    },
+    {
+      "bert_conf": 0.9966065883636475,
+      "bert": "positive",
+      "claude": "neutral",
+      "sentence": "I don’t want to click the article , but is this a great option for someone like me.",
+      "claude_rationale": "Question seeking information; no evaluation given, only mild reluctance to click."
+    },
+    {
+      "bert_conf": 0.9964054822921753,
+      "bert": "negative",
+      "claude": "neutral",
+      "sentence": "look for clock radios. you don't care about the radio functions but any decent clock radio separates out weekends from weekdays.",
+      "claude_rationale": "Practical recommendation with factual feature description; no evaluative sentiment."
+    },
+    {
+      "bert_conf": 0.9963368773460388,
+      "bert": "negative",
+      "claude": "neutral",
+      "sentence": "They can't decide if I'm male or female I guess.",
+      "claude_rationale": "Mild observation about inconsistent treatment; no clear evaluative polarity expressed."
+    },
+    {
+      "bert_conf": 0.9962549209594727,
+      "bert": "positive",
+      "claude": "negative",
+      "sentence": "The dynamic island, glowing apple logo and upgraded screen are amazing and super cool upgrades but not for a THOUSAND euro more than the regular MacBook Pro.",
+      "claude_rationale": "Praises upgrades strongly, but concluding verdict rejects the price; 'but' clause dominates toward negative value judgment."
+    },
+    {
+      "bert_conf": 0.9961106181144714,
+      "bert": "negative",
+      "claude": "neutral",
+      "sentence": "If they already have a framework agreement, best milk it for what it's worth because demand for high end smartphones is at some point going to go down with price increases.",
+      "claude_rationale": "Business strategy speculation; no clear evaluative attitude expressed."
+    },
+    {
+      "bert_conf": 0.9960715770721436,
+      "bert": "positive",
+      "claude": "neutral",
+      "sentence": "So I bought this and I now understand one thing so clearly.",
+      "claude_rationale": "Setup statement; no evaluation expressed, polarity unclear."
+    },
+    {
+      "bert_conf": 0.9959538578987122,
+      "bert": "negative",
+      "claude": "neutral",
+      "sentence": "The root cause is the hinge .",
+      "claude_rationale": "Factual diagnosis of a problem's cause; no explicit evaluative attitude."
+    },
+    {
+      "bert_conf": 0.9958087205886841,
+      "bert": "negative",
+      "claude": "neutral",
+      "sentence": "Potential Windows killer what happens when they release desktop PCs and all in ones?",
+      "claude_rationale": "Speculative question about future products; no clear evaluation expressed."
+    },
+    {
+      "bert_conf": 0.995781660079956,
+      "bert": "negative",
+      "claude": "neutral",
+      "sentence": "Even wanted Vision Pro to be cheap & wanted to fast track a affordable, more portable Vision headset.",
+      "claude_rationale": "Describes someone's wishes/plans for a product; no clear evaluation expressed."
+    }
+  ]
+}

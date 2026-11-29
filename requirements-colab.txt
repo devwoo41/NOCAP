@@ -1,0 +1,11 @@
+transformers>=4.45
+datasets>=3.0
+accelerate>=1.0
+peft>=0.13
+scikit-learn
+pandas
+numpy
+tqdm
+sentencepiece
+tiktoken
+protobuf

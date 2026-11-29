@@ -1,0 +1,78 @@
+{
+  "n_html_files": 97,
+  "n_candidates": 2788,
+  "n_sampled": 300,
+  "per_domain_candidates": {
+    "movie": 1385,
+    "product": 1403
+  },
+  "per_domain_sampled": {
+    "movie": 150,
+    "product": 150
+  },
+  "cue_in_sample": 210,
+  "source_type_in_sample": {
+    "comment": 258,
+    "post_body": 40,
+    "post_title": 2
+  },
+  "per_subreddit_candidates": {
+    "r/movies": 889,
+    "r/MovieSuggestions": 111,
+    "r/TrueFilm": 385,
+    "r/headphones": 261,
+    "r/apple": 272,
+    "r/gadgets": 100,
+    "r/BuyItForLife": 292,
+    "r/MechanicalKeyboards": 208,
+    "r/Android": 270
+  },
+  "filter_reasons": {
+    "no_terminal_punct": 609,
+    "too_long": 97,
+    "too_short": 1201,
+    "excluded_substring": 51,
+    "excluded_prefix": 4,
+    "non_ascii": 13,
+    "post_cap": 810,
+    "duplicate": 28,
+    "shouting": 3
+  },
+  "config": {
+    "seed": 42,
+    "target_per_domain": 150,
+    "cue_fraction": 0.7,
+    "max_sentences_per_comment": 3,
+    "max_per_post": 40,
+    "filters": {
+      "min_words": 6,
+      "max_words": 40,
+      "min_ascii_ratio": 0.95,
+      "exclude_substrings": [
+        "http://",
+        "https://",
+        "www.",
+        "[deleted]",
+        "[removed]",
+        "edit:",
+        "/r/",
+        "/u/",
+        " u/",
+        " r/",
+        "reddit",
+        "upvote",
+        "downvote",
+        "mods ",
+        "moderator"
+      ],
+      "exclude_if_starts_with": [
+        ">",
+        "*",
+        "-",
+        "|",
+        "#",
+        "^"
+      ]
+    }
+  }
+}

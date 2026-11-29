@@ -1,0 +1,14 @@
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+ & \multicolumn{4}{c}{SST-3 test (in-domain)} & \multicolumn{4}{c}{DynaSent (OOD)} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Checkpoint & L18 & L24 & L32 & L36 & L18 & L24 & L32 & L36 \\
+\midrule
+base (no fine-tuning) & 0.003 & 0.004 & 0.025 & 0.022 & 0.009 & 0.009 & 0.016 & 0.018 \\
+CE & 0.004 & 0.012 & 0.127 & 0.198 & 0.009 & 0.010 & 0.033 & 0.044 \\
+CE+SupCon@L18, $\lambda{=}1$ & 0.021 & 0.020 & 0.144 & 0.212 & 0.011 & 0.011 & 0.036 & 0.046 \\
+SupCon-only@L18 & 0.045 & 0.019 & 0.046 & 0.045 & 0.013 & 0.010 & 0.019 & 0.021 \\
+SupCon-only@L36$^\dagger$ & 0.004 & 0.009 & 0.160 & 0.225 & 0.009 & 0.010 & 0.037 & 0.045 \\
+CE+SupCon@L36, $\lambda{=}0.3^\dagger$ & 0.004 & 0.011 & 0.136 & 0.196 & 0.009 & 0.010 & 0.032 & 0.040 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,201 @@
+{
+  "run_name": "qwen25-05b_ce_supcon_L18_lora_s42_quick",
+  "config": {
+    "mode": "ce_supcon",
+    "model": "Qwen/Qwen2.5-0.5B",
+    "supcon_layer": 18,
+    "temperature": 0.1,
+    "supcon_weight": 1.0,
+    "proj_dim": 128,
+    "epochs": 1,
+    "bs": 16,
+    "grad_accum": 2,
+    "lr": 0.0002,
+    "head_lr": 0.001,
+    "max_len": 128,
+    "no_lora": false,
+    "lora_r": 16,
+    "no_grad_ckpt": false,
+    "head_epochs": 10,
+    "ckpt_every": 100,
+    "resume": false,
+    "no_save_model": false,
+    "seed": 42,
+    "quick": true,
+    "lora": true,
+    "num_layers": 24,
+    "trainable_params": 3083907
+  },
+  "env": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "cuda": true,
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "gpu_mem_gb": 95.0
+  },
+  "finished_at": "2026-11-24T04:21:01",
+  "elapsed_min": 0.1,
+  "metrics": {
+    "sst3_valid": {
+      "n": 256,
+      "accuracy": 0.3594,
+      "macro_f1": 0.218,
+      "per_class_f1": {
+        "negative": 0.0708,
+        "neutral": 0.0541,
+        "positive": 0.5292
+      },
+      "per_class_recall": {
+        "negative": 0.0426,
+        "neutral": 0.0328,
+        "positive": 0.8515
+      },
+      "confusion_rows_gold_cols_pred": [
+        [
+          4,
+          4,
+          86
+        ],
+        [
+          7,
+          2,
+          52
+        ],
+        [
+          8,
+          7,
+          86
+        ]
+      ]
+    },
+    "sst3_test": {
+      "n": 256,
+      "accuracy": 0.3789,
+      "macro_f1": 0.2544,
+      "per_class_f1": {
+        "negative": 0.0364,
+        "neutral": 0.1918,
+        "positive": 0.535
+      },
+      "per_class_recall": {
+        "negative": 0.0215,
+        "neutral": 0.125,
+        "positive": 0.8224
+      },
+      "confusion_rows_gold_cols_pred": [
+        [
+          2,
+          2,
+          89
+        ],
+        [
+          4,
+          7,
+          45
+        ],
+        [
+          11,
+          8,
+          88
+        ]
+      ]
+    },
+    "dynasent_r1": {
+      "n": 256,
+      "accuracy": 0.3242,
+      "macro_f1": 0.3151,
+      "per_class_f1": {
+        "negative": 0.3247,
+        "neutral": 0.3923,
+        "positive": 0.2282
+      },
+      "per_class_recall": {
+        "negative": 0.2874,
+        "neutral": 0.4607,
+        "positive": 0.2125
+      },
+      "confusion_rows_gold_cols_pred": [
+        [
+          25,
+          30,
+          32
+        ],
+        [
+          28,
+          41,
+          20
+        ],
+        [
+          14,
+          49,
+          17
+        ]
+      ]
+    },
+    "dynasent_r2": {
+      "n": 256,
+      "accuracy": 0.2617,
+      "macro_f1": 0.2531,
+      "per_class_f1": {
+        "negative": 0.1678,
+        "neutral": 0.3077,
+        "positive": 0.2838
+      },
+      "per_class_recall": {
+        "negative": 0.1519,
+        "neutral": 0.3696,
+        "positive": 0.2471
+      },
+      "confusion_rows_gold_cols_pred": [
+        [
+          12,
+          47,
+          20
+        ],
+        [
+          36,
+          34,
+          22
+        ],
+        [
+          16,
+          48,
+          21
+        ]
+      ]
+    },
+    "dynasent_all": {
+      "n": 512,
+      "accuracy": 0.293,
+      "macro_f1": 0.2846,
+      "per_class_f1": {
+        "negative": 0.2492,
+        "neutral": 0.3488,
+        "positive": 0.2559
+      },
+      "per_class_recall": {
+        "negative": 0.2229,
+        "neutral": 0.4144,
+        "positive": 0.2303
+      },
+      "confusion_rows_gold_cols_pred": [
+        [
+          37,
+          77,
+          52
+        ],
+        [
+          64,
+          75,
+          42
+        ],
+        [
+          30,
+          97,
+          38
+        ]
+      ]
+    },
+    "best_epoch": 1
+  }
+}

@@ -1,0 +1,11 @@
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Model & SST-3 test F1 & \textbf{DynaSent F1} & Neutral recall \\
+\midrule
+BERT-base, CE (full FT) & 0.670 $\pm$ 0.006 & 0.556 $\pm$ 0.011 & 0.51 $\pm$ 0.03 \\
+Qwen2.5-3B, CE (LoRA) & 0.720 $\pm$ 0.012 & 0.612 $\pm$ 0.003 & 0.51 $\pm$ 0.11 \\
+Qwen2.5-3B, CE+SupCon@L18, $\lambda{=}1$ (LoRA) & 0.715 $\pm$ 0.003 & 0.598 $\pm$ 0.024 & 0.44 $\pm$ 0.09 \\
+Qwen2.5-3B, SupCon-only@L18 (LoRA), head on L36 & 0.650 $\pm$ 0.010 & 0.456 $\pm$ 0.011 & 0.24 $\pm$ 0.06 \\
+\quad same model, head on L18 (the SupCon layer) & 0.691 $\pm$ 0.021 & 0.494 $\pm$ 0.052 & 0.51 $\pm$ 0.25 \\
+\bottomrule
+\end{tabular}

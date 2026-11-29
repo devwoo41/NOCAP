@@ -1,0 +1,16 @@
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Run (seed 42) & SST-3 & DynaSent & $\Delta$ & Neu-R \\
+\midrule
+CE (control), LoRA & 0.702 & 0.582 & --- & 0.55 \\
+CE+SC@L18 $\lambda{=}1$, LoRA & 0.696 & 0.581 & -0.0 & 0.38 \\
+CE+SC@L18 $\lambda{=}0.3$, LoRA & 0.704 & 0.590 & +0.8 & 0.57 \\
+CE+SC@L18 $\lambda{=}0.1$, LoRA & 0.718 & 0.599 & +1.7 & 0.54 \\
+CE+SC@L36 $\lambda{=}0.3$, LoRA & 0.725 & 0.610 & +2.8 & 0.61 \\
+CE+SC@L18 $\lambda{=}0.3$, +MLP & 0.719 & 0.601 & +1.9 & 0.57 \\
+CE+SC@L18 $\lambda{=}0.3$, full & 0.711 & 0.628 & +4.6 & 0.62 \\
+SC-only@L18, LoRA & 0.645 & 0.502 & -7.9 & 0.37 \\
+SC-only@L36, LoRA & 0.682 & 0.528 & -5.3 & 0.40 \\
+SC-only@L18, full & 0.666 & 0.515 & -6.7 & 0.44 \\
+\bottomrule
+\end{tabular}

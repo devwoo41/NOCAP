@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+# generated data (rebuilt by 01 / 04)
+data/sst3/
+data/dynasent/
+data/reddit/raw_html/*
+!data/reddit/raw_html/.gitkeep
+data/reddit/raw/reddit_candidates.jsonl
+# model weights / checkpoints written by the training scripts
+results/*/model/
+results/*/checkpoint/
+results/*/predictions_dynasent.csv

@@ -1,0 +1,80 @@
+{
+  "headless": false,
+  "delay_sec": [
+    8.0,
+    15.0
+  ],
+  "listing_wait_ms": 8000,
+  "post_wait_ms": 6000,
+  "listing_scrolls": 3,
+  "min_comments": 5,
+  "posts_per_source": 8,
+  "domains": {
+    "movie": [
+      {
+        "name": "movies_top_month",
+        "url": "https://www.reddit.com/r/movies/top/?t=month"
+      },
+      {
+        "name": "movies_top_year",
+        "url": "https://www.reddit.com/r/movies/top/?t=year"
+      },
+      {
+        "name": "movies_flair_review",
+        "url": "https://www.reddit.com/r/movies/?f=flair_name%3A%22Review%22"
+      },
+      {
+        "name": "truefilm_top_month",
+        "url": "https://www.reddit.com/r/TrueFilm/top/?t=month"
+      },
+      {
+        "name": "moviesuggestions_top_month",
+        "url": "https://www.reddit.com/r/MovieSuggestions/top/?t=month"
+      },
+      {
+        "name": "flicks_top_year",
+        "url": "https://www.reddit.com/r/flicks/top/?t=year"
+      },
+      {
+        "name": "television_top_month",
+        "url": "https://www.reddit.com/r/television/top/?t=month"
+      }
+    ],
+    "product": [
+      {
+        "name": "buyitforlife_top_month",
+        "url": "https://www.reddit.com/r/BuyItForLife/top/?t=month"
+      },
+      {
+        "name": "headphones_top_month",
+        "url": "https://www.reddit.com/r/headphones/top/?t=month"
+      },
+      {
+        "name": "gadgets_top_month",
+        "url": "https://www.reddit.com/r/gadgets/top/?t=month"
+      },
+      {
+        "name": "mechanicalkeyboards_top_month",
+        "url": "https://www.reddit.com/r/MechanicalKeyboards/top/?t=month"
+      },
+      {
+        "name": "android_top_month",
+        "url": "https://www.reddit.com/r/Android/top/?t=month"
+      },
+      {
+        "name": "apple_top_month",
+        "url": "https://www.reddit.com/r/apple/top/?t=month"
+      },
+      {
+        "name": "productreviews_top_year",
+        "url": "https://www.reddit.com/r/ProductReviews/top/?t=year"
+      }
+    ]
+  },
+  "backoff_sec": [
+    60,
+    180,
+    420,
+    900
+  ]
+}

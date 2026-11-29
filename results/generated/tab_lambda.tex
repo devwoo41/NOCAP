@@ -1,0 +1,13 @@
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \multicolumn{2}{c}{gap (SST-3)} & \multicolumn{2}{c}{probe F1} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Weight $\lambda$ (L18) & L18 & L36 & L18 SST-3 & L36 Dyn. \\
+\midrule
+$\lambda{=}0$ (CE) & 0.003 & 0.138 & 0.660 & 0.501 \\
+$\lambda{=}0.1$ & 0.005 & 0.177 & 0.679 & 0.517 \\
+$\lambda{=}0.3$ & 0.007 & 0.144 & 0.669 & 0.482 \\
+$\lambda{=}0.3$, LoRA+MLP & 0.014 & 0.226 & 0.691 & 0.544 \\
+SupCon-only & 0.023 & 0.039 & 0.689 & 0.479 \\
+\bottomrule
+\end{tabular}

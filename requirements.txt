@@ -1,0 +1,13 @@
+# Local (CPU) environment: Phase 1-3 scripts and the result analysis notebooks.
+# GPU training (notebooks 05-07) uses requirements-colab.txt on Colab.
+pandas
+numpy
+matplotlib
+scikit-learn
+playwright          # Phase 1: python -m playwright install chromium
+torch               # Phase 3: BERT-base-SST-2 inference on CPU
+transformers
+datasets            # Phase 4: SST-5 download
+requests
+jupyter
+nbformat

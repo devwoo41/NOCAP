@@ -1,0 +1,21 @@
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Model & Gold & $\to$ neg & $\to$ neu & $\to$ pos \\
+\midrule
+\multirow{3}{*}{BERT CE} & negative & 64\% & 22\% & 14\% \\
+ & neutral & 33\% & 51\% & 16\% \\
+ & positive & 23\% & 25\% & 52\% \\
+\midrule
+\multirow{3}{*}{Qwen CE} & negative & 69\% & 23\% & 8\% \\
+ & neutral & 27\% & 51\% & 22\% \\
+ & positive & 14\% & 22\% & 64\% \\
+\midrule
+\multirow{3}{*}{Qwen CE+SupCon@L18} & negative & 65\% & 22\% & 13\% \\
+ & neutral & 23\% & 44\% & 33\% \\
+ & positive & 12\% & 16\% & 72\% \\
+\midrule
+\multirow{3}{*}{Qwen SupCon-only@L18} & negative & 55\% & 19\% & 26\% \\
+ & neutral & 34\% & 24\% & 42\% \\
+ & positive & 24\% & 13\% & 64\% \\
+\bottomrule
+\end{tabular}
